@@ -1,0 +1,4 @@
+Kenney, 50 RPG sound effects (CC0): https://opengameart.org/content/50-rpg-sound-effects
+Edited samples: cloth2, drawKnife1, chop, creak1, bookPlace2.
+Spear contact: beltHandle1 and cloth2 from the same Kenney CC0 pack.
+Two-handed dao: cloth3, drawKnife2, chop and beltHandle1 from the same CC0 pack.
